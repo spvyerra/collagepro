@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(160deg, #fff4e8 0%, #ffe9ef 55%, #f3e8ff 100%);
+  min-height: 100vh;
+  color: #4a3728;
+}
