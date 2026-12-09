@@ -82,7 +82,7 @@ export default function App() {
   return (
     <main className="app">
       <h1>CollagePro</h1>
-      <p className="tagline">Turn your photos into a collage she'll love. Private by design - nothing ever leaves this browser.</p>
+      <p className="tagline">Turn your photos into a collage you will love. Private by design - nothing ever leaves this browser.</p>
 
       <label className="upload">
         Add photos
